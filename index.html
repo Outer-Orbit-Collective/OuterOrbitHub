@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Outer Orbit Collective — After-Hours Radar &amp; Release Logistics</title>
-  <meta name="description" content="After-hours radar &amp; release logistics. Small collective. Big spreadsheets. Good songs." />
+  <meta name="description" content="After-hours radar &amp; release logistics. Small collective. Big spreadsheets. Repeat-worthy." />
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -127,6 +127,7 @@
 
     .nav-tab {
       transition: all 0.18s ease;
+      cursor: pointer;
     }
     .nav-tab.active {
       background: rgba(34, 211, 238, 0.14);
@@ -151,27 +152,27 @@
   <!-- Sticky Navigation Header -->
   <header class="sticky top-0 z-40 border-b border-violetGlow/15 bg-void/85 backdrop-blur-md">
     <div class="max-w-3xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-2">
-      <button type="button" onclick="showPage('home')" class="flex items-center gap-2 group focus:outline-none shrink-0">
+      <a href="#home" data-page="home" onclick="showPage('home', event)" class="flex items-center gap-2 group focus:outline-none shrink-0">
         <span class="w-2.5 h-2.5 rounded-full bg-cyanBright shadow-[0_0_10px_#22D3EE] group-hover:scale-125 transition-transform"></span>
         <span class="font-display font-semibold tracking-tight text-sm sm:text-base text-lilacText">
           OUTER ORBIT
         </span>
-      </button>
+      </a>
 
       <!-- 4-Page Menu System -->
       <nav aria-label="Main navigation" class="flex items-center gap-1 sm:gap-1.5 overflow-x-auto py-1">
-        <button type="button" data-page="home" onclick="showPage('home')" class="nav-tab active text-xs font-medium text-lavenderMuted hover:text-lilacText border border-transparent px-2.5 sm:px-3 py-1.5 rounded-full whitespace-nowrap">
+        <a href="#home" data-page="home" onclick="showPage('home', event)" class="nav-tab active text-xs font-medium text-lavenderMuted hover:text-lilacText border border-transparent px-2.5 sm:px-3 py-1.5 rounded-full whitespace-nowrap">
           Home
-        </button>
-        <button type="button" data-page="about" onclick="showPage('about')" class="nav-tab text-xs font-medium text-lavenderMuted hover:text-lilacText border border-transparent px-2.5 sm:px-3 py-1.5 rounded-full whitespace-nowrap">
+        </a>
+        <a href="#about" data-page="about" onclick="showPage('about', event)" class="nav-tab text-xs font-medium text-lavenderMuted hover:text-lilacText border border-transparent px-2.5 sm:px-3 py-1.5 rounded-full whitespace-nowrap">
           About Me
-        </button>
-        <button type="button" data-page="process" onclick="showPage('process')" class="nav-tab text-xs font-medium text-lavenderMuted hover:text-lilacText border border-transparent px-2.5 sm:px-3 py-1.5 rounded-full whitespace-nowrap">
+        </a>
+        <a href="#process" data-page="process" onclick="showPage('process', event)" class="nav-tab text-xs font-medium text-lavenderMuted hover:text-lilacText border border-transparent px-2.5 sm:px-3 py-1.5 rounded-full whitespace-nowrap">
           How We Work
-        </button>
-        <button type="button" data-page="submissions" onclick="showPage('submissions')" class="nav-tab text-xs font-semibold text-cyanBright hover:bg-cardHover border border-cyanBright/35 px-2.5 sm:px-3.5 py-1.5 rounded-full whitespace-nowrap">
+        </a>
+        <a href="#submissions" data-page="submissions" onclick="showPage('submissions', event)" class="nav-tab text-xs font-semibold text-cyanBright hover:bg-cardHover border border-cyanBright/35 px-2.5 sm:px-3.5 py-1.5 rounded-full whitespace-nowrap">
           Submissions
-        </button>
+        </a>
       </nav>
     </div>
   </header>
@@ -181,179 +182,4 @@
     <!-- PAGE 1: HOME (Company About, Goals & Direction + Live Rotation) -->
     <section id="page-home" class="page-panel active space-y-10">
       <div class="text-center flex flex-col items-center">
-        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-card/90 border border-violetGlow/30 mb-6 shadow-card-glow">
-          <span class="relative flex h-2 w-2">
-            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyanBright opacity-75"></span>
-            <span class="relative inline-flex rounded-full h-2 w-2 bg-cyanBright"></span>
-          </span>
-          <span class="font-mono text-[11px] sm:text-xs tracking-wide text-lavenderMuted">
-            Open to All Genres • Release Ops &amp; Curation
-          </span>
-        </div>
-
-        <!-- Custom Inline SVG Orbital Emblem -->
-        <div class="relative w-32 h-32 sm:w-36 sm:h-36 mb-5 flex items-center justify-center">
-          <div class="absolute inset-2 rounded-full bg-gradient-to-tr from-violetGlow/35 via-supernova/25 to-cyanBright/35 blur-xl pointer-events-none"></div>
-          <svg viewBox="0 0 200 200" class="w-full h-full relative z-10 drop-shadow-[0_0_18px_rgba(139,92,246,0.45)]" role="img" aria-label="Outer Orbit Collective Emblem">
-            <defs>
-              <linearGradient id="planetGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stop-color="#A855F7" />
-                <stop offset="55%" stop-color="#6D28D9" />
-                <stop offset="100%" stop-color="#0F0C24" />
-              </linearGradient>
-              <linearGradient id="cyanOrbitGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-                <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.95" />
-                <stop offset="50%" stop-color="#A855F7" stop-opacity="0.75" />
-                <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.95" />
-              </linearGradient>
-              <linearGradient id="badgeRim" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.7" />
-                <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.5" />
-                <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.7" />
-              </linearGradient>
-            </defs>
-            <circle cx="100" cy="100" r="92" fill="#0F0C24" stroke="url(#badgeRim)" stroke-width="2" />
-            <circle cx="100" cy="100" r="85" fill="none" stroke="#8B5CF6" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 4" />
-            <g class="orbit-ring-cw">
-              <ellipse cx="100" cy="100" rx="74" ry="27" transform="rotate(-28 100 100)" fill="none" stroke="url(#cyanOrbitGrad)" stroke-width="2" />
-              <circle cx="165" cy="65" r="4.2" fill="#22D3EE" />
-              <circle cx="165" cy="65" r="7.5" fill="#22D3EE" fill-opacity="0.22" />
-            </g>
-            <g class="orbit-ring-ccw">
-              <ellipse cx="100" cy="100" rx="70" ry="24" transform="rotate(34 100 100)" fill="none" stroke="#A855F7" stroke-opacity="0.75" stroke-width="1.6" />
-              <circle cx="42" cy="61" r="3.5" fill="#F3F0FF" />
-            </g>
-            <circle cx="100" cy="100" r="28" fill="url(#planetGrad)" stroke="#22D3EE" stroke-opacity="0.5" stroke-width="1.2" />
-            <path d="M 84 82 A 24 24 0 0 1 118 115 A 22 22 0 0 0 84 82 Z" fill="#22D3EE" fill-opacity="0.32" />
-            <path d="M 74 104 Q 100 114 126 101" fill="none" stroke="#F3F0FF" stroke-opacity="0.45" stroke-width="1.2" />
-            <path class="star-twinkle-1" d="M 146 36 L 148 42 L 154 44 L 148 46 L 146 52 L 144 46 L 138 44 L 144 42 Z" fill="#22D3EE" />
-            <path class="star-twinkle-2" d="M 52 142 L 53.5 146.5 L 58 148 L 53.5 149.5 L 52 154 L 50.5 149.5 L 46 148 L 50.5 146.5 Z" fill="#F3F0FF" />
-            <circle cx="148" cy="144" r="1.8" fill="#A855F7" />
-            <circle cx="56" cy="48" r="1.6" fill="#22D3EE" />
-          </svg>
-        </div>
-
-        <h1 class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-lilacText">
-          Outer Orbit Collective
-        </h1>
-        <p class="font-mono text-xs sm:text-sm text-cyanBright mt-1.5 tracking-wide">
-          @outerorbit.collective
-        </p>
-        <p class="mt-4 max-w-md text-sm sm:text-base leading-relaxed text-lavenderMuted">
-          After-hours radar &amp; release logistics
-          <span class="block text-lilacText font-medium mt-1">
-            Small collective. Big spreadsheets. Good songs.
-          </span>
-        </p>
-      </div>
-
-      <!-- Mission / Goals & Direction -->
-      <div class="cosmos-card rounded-3xl p-5 sm:p-7 space-y-5">
-        <div>
-          <span class="font-mono text-[11px] uppercase tracking-widest text-supernova">
-            MISSION &amp; DIRECTION
-          </span>
-          <h2 class="font-display text-xl sm:text-2xl font-bold text-lilacText mt-1">
-            Built for Good Songs, Not Industry Theater
-          </h2>
-        </div>
-
-        <p class="text-sm sm:text-[15px] text-lavenderMuted leading-relaxed">
-          Outer Orbit Collective is an independent, after-hours music curation and release-ops project. The goal is simple: give overlooked tracks a quiet, honest look—and help independent artists keep timelines, checklists, and playlist outreach from turning into 11:58 PM chaos.
-        </p>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
-          <div class="rounded-2xl bg-deep/75 border border-violetGlow/20 p-4">
-            <h3 class="font-display text-sm font-semibold text-cyanBright">Genre-Agnostic Orbit</h3>
-            <p class="text-xs text-lavenderMuted mt-1 leading-relaxed">
-              Pop, singer-songwriter, R&amp;B, hip-hop, rock, lo-fi, or electronic—if a track holds up after midnight, it belongs in the queue.
-            </p>
-          </div>
-          <div class="rounded-2xl bg-deep/75 border border-violetGlow/20 p-4">
-            <h3 class="font-display text-sm font-semibold text-supernova">Where This Is Headed</h3>
-            <p class="text-xs text-lavenderMuted mt-1 leading-relaxed">
-              Starting lean with curated listening, transparent tracking sheets, and one-on-one release support—growing slowly without fake roster hype.
-            </p>
-          </div>
-        </div>
-
-        <div class="flex flex-wrap gap-2.5 pt-1">
-          <button type="button" onclick="showPage('process')" class="px-4 py-2 rounded-xl bg-deep hover:bg-cardHover border border-violetGlow/35 text-xs font-mono text-lilacText transition-colors">
-            See how we work →
-          </button>
-          <button type="button" onclick="showPage('submissions')" class="px-4 py-2 rounded-xl bg-gradient-to-r from-supernova to-cyanBright text-void font-display font-semibold text-xs shadow-cyan-btn transition-opacity hover:opacity-95">
-            Submit a track →
-          </button>
-        </div>
-      </div>
-
-      <!-- Live Spotify Rotation -->
-      <div class="cosmos-card rounded-3xl p-5 sm:p-7">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-violetGlow/20">
-          <div>
-            <span class="font-mono text-[11px] uppercase tracking-widest text-cyanBright">
-              ROTATION // LIVE_SPOTIFY
-            </span>
-            <h2 class="font-display text-lg sm:text-xl font-bold text-lilacText mt-0.5">
-              Late-Night Spins
-            </h2>
-          </div>
-          <a
-            href="https://open.spotify.com/playlist/2l1W7gc1sPFWTpuJylB6X4?si=zwYfiaAbS56EgjpxwhPPXA&utm_source=native-share-menu&pi=4o0gTob-RM-oL&sci=spotify%3Acard-config%3A38Fxp0nCIRysJXwQFzoIXm"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="font-mono text-xs px-3.5 py-2 rounded-full bg-cyanBright/15 text-cyanBright border border-cyanBright/40 hover:bg-cyanBright/25 transition-colors inline-flex items-center gap-1.5 shrink-0"
-          >
-            <span>Open in Spotify</span>
-            <span>→</span>
-          </a>
-        </div>
-
-        <div class="mt-4">
-          <iframe
-            style="border-radius:16px"
-            src="https://open.spotify.com/embed/playlist/2l1W7gc1sPFWTpuJylB6X4?utm_source=generator&theme=0"
-            width="100%"
-            height="352"
-            frameBorder="0"
-            allowfullscreen=""
-            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-            loading="lazy"
-            title="Outer Orbit Collective Late-Night Spins Spotify Playlist">
-          </iframe>
-        </div>
-        <p class="mt-3 font-mono text-[11px] text-lavenderMuted">
-          Synced straight from Spotify. Built for people whose best ideas happen after the algorithm clocks out.
-        </p>
-      </div>
-    </section>
-
-    <!-- PAGE 2: ABOUT ME -->
-    <section id="page-about" class="page-panel space-y-6">
-      <div class="space-y-1">
-        <span class="font-mono text-xs uppercase tracking-widest text-cyanBright">
-          ABOUT ME // THE PERSON BEHIND THE TABS
-        </span>
-        <h2 class="font-display text-2xl sm:text-3xl font-bold text-lilacText">
-          Who’s Actually Running This
-        </h2>
-      </div>
-
-      <div class="cosmos-card rounded-3xl p-5 sm:p-7 space-y-5">
-        <p class="text-sm sm:text-[15px] text-lilacText leading-relaxed">
-          Short version: I’m a one-person operation who prefers clean spreadsheets, late-night listening, and behind-the-scenes follow-through over loud agency pitches.
-        </p>
-        <p class="text-sm sm:text-[15px] text-lavenderMuted leading-relaxed">
-          My background is in <strong class="text-lilacText font-medium">film editing</strong>—which mostly taught me pacing, restraint, and noticing the small missing detail before anyone else does. I’m not a major label, a PR firm, or pretending to have a 12-person staff. Outer Orbit Collective is my way of putting that same calm, organized energy into music discovery and release logistics.
-        </p>
-
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
-          <div class="rounded-2xl bg-deep/80 border border-violetGlow/20 p-4">
-            <span class="font-mono text-[11px] text-cyanBright block mb-1">01 // PACE</span>
-            <p class="text-xs text-lavenderMuted leading-relaxed">
-              Slow, intentional listening—no frantic trend-chasing or copy-paste spam.
-            </p>
-          </div>
-          <div class="rounded-2xl bg-deep/80 border border-violetGlow/20 p-4">
-            <span class="font-mono text-[11px] text-supernova block mb-1">02 // STYLE</span>
-            <p class="text-xs text-
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-card/90 border border-violetGlow/3
