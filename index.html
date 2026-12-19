@@ -182,4 +182,639 @@
     <!-- PAGE 1: HOME (Company About, Goals & Direction + Live Rotation) -->
     <section id="page-home" class="page-panel active space-y-10">
       <div class="text-center flex flex-col items-center">
-        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-card/90 border border-violetGlow/3
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-card/90 border border-violetGlow/30 mb-6 shadow-card-glow">
+          <span class="relative flex h-2 w-2">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyanBright opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2 w-2 bg-cyanBright"></span>
+          </span>
+          <span class="font-mono text-[11px] sm:text-xs tracking-wide text-lavenderMuted">
+            Open to All Genres • Release Ops &amp; Curation
+          </span>
+        </div>
+
+        <!-- Custom Inline SVG Orbital Emblem -->
+        <div class="relative w-32 h-32 sm:w-36 sm:h-36 mb-5 flex items-center justify-center">
+          <div class="absolute inset-2 rounded-full bg-gradient-to-tr from-violetGlow/35 via-supernova/25 to-cyanBright/35 blur-xl pointer-events-none"></div>
+          <svg viewBox="0 0 200 200" class="w-full h-full relative z-10 drop-shadow-[0_0_18px_rgba(139,92,246,0.45)]" role="img" aria-label="Outer Orbit Collective Emblem">
+            <defs>
+              <linearGradient id="planetGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#A855F7" />
+                <stop offset="55%" stop-color="#6D28D9" />
+                <stop offset="100%" stop-color="#0F0C24" />
+              </linearGradient>
+              <linearGradient id="cyanOrbitGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.95" />
+                <stop offset="50%" stop-color="#A855F7" stop-opacity="0.75" />
+                <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.95" />
+              </linearGradient>
+              <linearGradient id="badgeRim" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.7" />
+                <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.5" />
+                <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.7" />
+              </linearGradient>
+            </defs>
+            <circle cx="100" cy="100" r="92" fill="#0F0C24" stroke="url(#badgeRim)" stroke-width="2" />
+            <circle cx="100" cy="100" r="85" fill="none" stroke="#8B5CF6" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 4" />
+            <g class="orbit-ring-cw">
+              <ellipse cx="100" cy="100" rx="74" ry="27" transform="rotate(-28 100 100)" fill="none" stroke="url(#cyanOrbitGrad)" stroke-width="2" />
+              <circle cx="165" cy="65" r="4.2" fill="#22D3EE" />
+              <circle cx="165" cy="65" r="7.5" fill="#22D3EE" fill-opacity="0.22" />
+            </g>
+            <g class="orbit-ring-ccw">
+              <ellipse cx="100" cy="100" rx="70" ry="24" transform="rotate(34 100 100)" fill="none" stroke="#A855F7" stroke-opacity="0.75" stroke-width="1.6" />
+              <circle cx="42" cy="61" r="3.5" fill="#F3F0FF" />
+            </g>
+            <circle cx="100" cy="100" r="28" fill="url(#planetGrad)" stroke="#22D3EE" stroke-opacity="0.5" stroke-width="1.2" />
+            <path d="M 84 82 A 24 24 0 0 1 118 115 A 22 22 0 0 0 84 82 Z" fill="#22D3EE" fill-opacity="0.32" />
+            <path d="M 74 104 Q 100 114 126 101" fill="none" stroke="#F3F0FF" stroke-opacity="0.45" stroke-width="1.2" />
+            <path class="star-twinkle-1" d="M 146 36 L 148 42 L 154 44 L 148 46 L 146 52 L 144 46 L 138 44 L 144 42 Z" fill="#22D3EE" />
+            <path class="star-twinkle-2" d="M 52 142 L 53.5 146.5 L 58 148 L 53.5 149.5 L 52 154 L 50.5 149.5 L 46 148 L 50.5 146.5 Z" fill="#F3F0FF" />
+            <circle cx="148" cy="144" r="1.8" fill="#A855F7" />
+            <circle cx="56" cy="48" r="1.6" fill="#22D3EE" />
+          </svg>
+        </div>
+
+        <h1 class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-lilacText">
+          Outer Orbit Collective
+        </h1>
+        <p class="font-mono text-xs sm:text-sm text-cyanBright mt-1.5 tracking-wide">
+          @outerorbit.collective
+        </p>
+        <p class="mt-4 max-w-md text-sm sm:text-base leading-relaxed text-lavenderMuted">
+          After-hours radar &amp; release logistics
+          <span class="block text-lilacText font-medium mt-1">
+            Small collective. Big spreadsheets. Repeat-worthy.
+          </span>
+        </p>
+      </div>
+
+      <!-- Mission / Goals & Direction -->
+      <div class="cosmos-card rounded-3xl p-5 sm:p-7 space-y-5">
+        <div>
+          <span class="font-mono text-[11px] uppercase tracking-widest text-supernova">
+            MISSION &amp; DIRECTION
+          </span>
+          <h2 class="font-display text-xl sm:text-2xl font-bold text-lilacText mt-1">
+            Built for Late-Night Rotation, Not Industry Theater
+          </h2>
+        </div>
+
+        <p class="text-sm sm:text-[15px] text-lavenderMuted leading-relaxed">
+          Outer Orbit Collective is an independent, after-hours music curation and release-ops project. The goal is simple: give overlooked tracks a quiet, honest look—and help independent artists keep timelines, checklists, and playlist outreach from turning into 11:58 PM chaos.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+          <div class="rounded-2xl bg-deep/75 border border-violetGlow/20 p-4">
+            <h3 class="font-display text-sm font-semibold text-cyanBright">Genre-Agnostic Orbit</h3>
+            <p class="text-xs text-lavenderMuted mt-1 leading-relaxed">
+              Pop, singer-songwriter, R&amp;B, hip-hop, rock, lo-fi, or electronic—if a track holds up after midnight, it belongs in the queue.
+            </p>
+          </div>
+          <div class="rounded-2xl bg-deep/75 border border-violetGlow/20 p-4">
+            <h3 class="font-display text-sm font-semibold text-supernova">Where This Is Headed</h3>
+            <p class="text-xs text-lavenderMuted mt-1 leading-relaxed">
+              Starting lean with curated listening, transparent tracking sheets, and one-on-one release support—growing slowly without fake roster hype.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-2.5 pt-1">
+          <a href="#process" data-page="process" onclick="showPage('process', event)" class="px-4 py-2 rounded-xl bg-deep hover:bg-cardHover border border-violetGlow/35 text-xs font-mono text-lilacText transition-colors">
+            See how we work →
+          </a>
+          <a href="#submissions" data-page="submissions" onclick="showPage('submissions', event)" class="px-4 py-2 rounded-xl bg-gradient-to-r from-supernova to-cyanBright text-void font-display font-semibold text-xs shadow-cyan-btn transition-opacity hover:opacity-95">
+            Submit a track →
+          </a>
+        </div>
+      </div>
+
+      <!-- Live Spotify Rotation -->
+      <div class="cosmos-card rounded-3xl p-5 sm:p-7">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-violetGlow/20">
+          <div>
+            <span class="font-mono text-[11px] uppercase tracking-widest text-cyanBright">
+              ROTATION // LIVE_SPOTIFY
+            </span>
+            <h2 class="font-display text-lg sm:text-xl font-bold text-lilacText mt-0.5">
+              Late-Night Spins
+            </h2>
+          </div>
+          <a
+            href="https://open.spotify.com/playlist/2l1W7gc1sPFWTpuJylB6X4?si=zwYfiaAbS56EgjpxwhPPXA&utm_source=native-share-menu&pi=4o0gTob-RM-oL&sci=spotify%3Acard-config%3A38Fxp0nCIRysJXwQFzoIXm"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="font-mono text-xs px-3.5 py-2 rounded-full bg-cyanBright/15 text-cyanBright border border-cyanBright/40 hover:bg-cyanBright/25 transition-colors inline-flex items-center gap-1.5 shrink-0"
+          >
+            <span>Open in Spotify</span>
+            <span>→</span>
+          </a>
+        </div>
+
+        <div class="mt-4">
+          <iframe
+            style="border-radius:16px"
+            src="https://open.spotify.com/embed/playlist/2l1W7gc1sPFWTpuJylB6X4?utm_source=generator&theme=0"
+            width="100%"
+            height="352"
+            frameBorder="0"
+            allowfullscreen=""
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            loading="lazy"
+            title="Outer Orbit Collective Late-Night Spins Spotify Playlist">
+          </iframe>
+        </div>
+        <p class="mt-3 font-mono text-[11px] text-lavenderMuted">
+          Synced straight from Spotify. Built for people whose best ideas happen after the algorithm clocks out.
+        </p>
+      </div>
+    </section>
+
+    <!-- PAGE 2: ABOUT ME -->
+    <section id="page-about" class="page-panel space-y-6">
+      <div class="space-y-1">
+        <span class="font-mono text-xs uppercase tracking-widest text-cyanBright">
+          ABOUT ME // THE PERSON BEHIND THE TABS
+        </span>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-lilacText">
+          Who’s Actually Running This
+        </h2>
+      </div>
+
+      <div class="cosmos-card rounded-3xl p-5 sm:p-7 space-y-5">
+        <p class="text-sm sm:text-[15px] text-lilacText leading-relaxed">
+          Short version: I’m a one-person operation who prefers clean spreadsheets, late-night listening, and behind-the-scenes follow-through over loud agency pitches.
+        </p>
+        <p class="text-sm sm:text-[15px] text-lavenderMuted leading-relaxed">
+          My background is in <strong class="text-lilacText font-medium">film editing</strong>—which mostly taught me pacing, restraint, and noticing the small missing detail before anyone else does. I’m not a major label, a PR firm, or pretending to have a 12-person staff. Outer Orbit Collective is my way of putting that same calm, organized energy into music discovery and release logistics.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
+          <div class="rounded-2xl bg-deep/80 border border-violetGlow/20 p-4">
+            <span class="font-mono text-[11px] text-cyanBright block mb-1">01 // PACE</span>
+            <p class="text-xs text-lavenderMuted leading-relaxed">
+              Slow, intentional listening—no frantic trend-chasing or copy-paste spam.
+            </p>
+          </div>
+          <div class="rounded-2xl bg-deep/80 border border-violetGlow/20 p-4">
+            <span class="font-mono text-[11px] text-supernova block mb-1">02 // STYLE</span>
+            <p class="text-xs text-lavenderMuted leading-relaxed">
+              Written, direct, and low-drama. Email and clear notes over endless meetings.
+            </p>
+          </div>
+          <div class="rounded-2xl bg-deep/80 border border-violetGlow/20 p-4">
+            <span class="font-mono text-[11px] text-lilacText block mb-1">03 // HONESTY</span>
+            <p class="text-xs text-lavenderMuted leading-relaxed">
+              Early-stage and transparent about what I can (and can’t) promise.
+            </p>
+          </div>
+        </div>
+
+        <div class="pt-2 flex flex-wrap gap-3">
+          <a href="#process" data-page="process" onclick="showPage('process', event)" class="px-4 py-2.5 rounded-xl bg-deep hover:bg-cardHover border border-violetGlow/35 text-xs font-mono text-cyanBright transition-colors">
+            Read what to expect →
+          </a>
+          <a href="#submissions" data-page="submissions" onclick="showPage('submissions', event)" class="px-4 py-2.5 rounded-xl bg-card hover:bg-cardHover border border-cyanBright/35 text-xs font-mono text-lilacText transition-colors">
+            Send a note →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 3: HOW WE WORK / WHAT TO EXPECT -->
+    <section id="page-process" class="page-panel space-y-6">
+      <div class="space-y-1">
+        <span class="font-mono text-xs uppercase tracking-widest text-supernova">
+          FLIGHT OPS // WHAT TO EXPECT
+        </span>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-lilacText">
+          How We Work
+        </h2>
+        <p class="text-xs sm:text-sm text-lavenderMuted">
+          You write the bridge. I keep the release out of 11:58 PM panic.
+        </p>
+      </div>
+
+      <div class="space-y-4">
+        <article class="cosmos-card rounded-2xl p-5 sm:p-6">
+          <div class="flex items-center gap-3">
+            <span class="font-mono text-xs font-semibold px-2.5 py-1 rounded-lg bg-cyanBright/15 text-cyanBright border border-cyanBright/30">
+              01
+            </span>
+            <h3 class="font-display text-lg font-bold text-lilacText">
+              Release Logistics &amp; Distribution Prep
+            </h3>
+          </div>
+          <p class="text-sm text-lavenderMuted leading-relaxed mt-3">
+            Timelines, splits, and upload checklists—mapped backwards from release day so nothing falls through the cracks.
+          </p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-deep text-lilacText/90 border border-violetGlow/20">Release Timelines</span>
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-deep text-lilacText/90 border border-violetGlow/20">ISRC &amp; Splits</span>
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-deep text-lilacText/90 border border-violetGlow/20">Distributor Setup</span>
+          </div>
+        </article>
+
+        <article class="cosmos-card rounded-2xl p-5 sm:p-6">
+          <div class="flex items-center gap-3">
+            <span class="font-mono text-xs font-semibold px-2.5 py-1 rounded-lg bg-supernova/15 text-supernova border border-supernova/30">
+              02
+            </span>
+            <h3 class="font-display text-lg font-bold text-lilacText">
+              Targeted Playlist Outreach
+            </h3>
+          </div>
+          <p class="text-sm text-lavenderMuted leading-relaxed mt-3">
+            Pitching songs to independent rooms that actually listen, logged in clean spreadsheets you can read anytime. No bot farms and no pay-for-play traps.
+          </p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-deep text-lilacText/90 border border-violetGlow/20">Hand-Vetted Curators</span>
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-deep text-lilacText/90 border border-violetGlow/20">Shared Tracking Sheets</span>
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-deep text-lilacText/90 border border-violetGlow/20">Organic Only</span>
+          </div>
+        </article>
+
+        <article class="cosmos-card rounded-2xl p-5 sm:p-6">
+          <div class="flex items-center gap-3">
+            <span class="font-mono text-xs font-semibold px-2.5 py-1 rounded-lg bg-violetGlow/20 text-lilacText border border-violetGlow/40">
+              03
+            </span>
+            <h3 class="font-display text-lg font-bold text-lilacText">
+              What You Can Expect From Me
+            </h3>
+          </div>
+          <ul class="mt-3 space-y-2 text-sm text-lavenderMuted leading-relaxed">
+            <li class="flex items-start gap-2.5">
+              <span class="text-cyanBright font-mono text-xs mt-1">→</span>
+              <span><strong class="text-lilacText font-medium">Real listens after midnight:</strong> Every link gets heard by a person, not filtered by a bot.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-cyanBright font-mono text-xs mt-1">→</span>
+              <span><strong class="text-lilacText font-medium">Zero fake guarantees:</strong> No promises of viral moments or playlist placements—just honest notes and organized follow-through.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-cyanBright font-mono text-xs mt-1">→</span>
+              <span><strong class="text-lilacText font-medium">Respect for credits &amp; audio:</strong> Nothing gets reposted or re-uploaded without clear credit and permission.</span>
+            </li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="pt-1 flex justify-end">
+        <a href="#submissions" data-page="submissions" onclick="showPage('submissions', event)" class="px-5 py-2.5 rounded-xl font-display font-semibold text-sm bg-gradient-to-r from-supernova to-cyanBright text-void hover:opacity-95 transition-all shadow-cyan-btn">
+          Go to Submissions →
+        </a>
+      </div>
+    </section>
+
+    <!-- PAGE 4: SUBMISSIONS -->
+    <section id="page-submissions" class="page-panel space-y-6">
+      <div class="space-y-1">
+        <span class="font-mono text-xs uppercase tracking-widest text-cyanBright">
+          DIRECT DISPATCH // SUBMISSIONS
+        </span>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-lilacText">
+          Transmit a Note
+        </h2>
+        <p class="text-xs sm:text-sm text-lavenderMuted">
+          No deck required. Drop a link before the coffee gets cold—submitting opens a pre-filled email draft to <span class="font-mono text-cyanBright">inquiries.outerorbit.co@gmail.com</span>.
+        </p>
+      </div>
+
+      <div class="cosmos-card rounded-3xl p-5 sm:p-7 relative overflow-hidden">
+        <form id="inline-inquiry-form" onsubmit="handleFormSubmit(event)" class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="inline-artist" class="block font-mono text-xs text-lavenderMuted mb-1.5">
+                Artist / Project Name *
+              </label>
+              <input
+                id="inline-artist"
+                name="artist"
+                type="text"
+                required
+                placeholder="e.g., Your Name / Artist Name"
+                class="w-full rounded-xl bg-deep/90 border border-violetGlow/30 focus:border-cyanBright focus:outline-none px-3.5 py-2.5 text-sm text-lilacText placeholder-lavenderMuted/45 transition-colors"
+              />
+            </div>
+
+            <div>
+              <label for="inline-genre" class="block font-mono text-xs text-lavenderMuted mb-1.5">
+                Primary Genre / Vibe *
+              </label>
+              <select
+                id="inline-genre"
+                name="genre"
+                class="w-full rounded-xl bg-deep/90 border border-violetGlow/30 focus:border-cyanBright focus:outline-none px-3.5 py-2.5 text-sm text-lilacText transition-colors"
+              >
+                <option value="Pop">Pop</option>
+                <option value="Hip-Hop / R&amp;B">Hip-Hop / R&amp;B</option>
+                <option value="Rock / Alt">Rock / Alt</option>
+                <option value="Electronic / Lo-Fi">Electronic / Lo-Fi</option>
+                <option value="Country / Folk / Acoustic">Country / Folk / Acoustic</option>
+                <option value="Singer-Songwriter">Singer-Songwriter</option>
+                <option value="Playlist Curator / Other">Playlist Curator / Other</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="inline-link" class="block font-mono text-xs text-lavenderMuted mb-1.5">
+              Link to Music or Profile (Spotify, TikTok, SoundCloud, Drive) *
+            </label>
+            <input
+              id="inline-link"
+              name="link"
+              type="url"
+              required
+              placeholder="https://open.spotify.com/artist/..."
+              class="w-full rounded-xl bg-deep/90 border border-violetGlow/30 focus:border-cyanBright focus:outline-none px-3.5 py-2.5 text-sm text-lilacText placeholder-lavenderMuted/45 transition-colors"
+            />
+          </div>
+
+          <div>
+            <span class="block font-mono text-xs text-lavenderMuted mb-2">
+              What Are You Reaching Out About?
+            </span>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+              <label class="cursor-pointer">
+                <input type="checkbox" name="needs" value="Playlist Rotation" class="sr-only ops-checkbox" checked />
+                <div class="ops-pill rounded-xl border border-violetGlow/30 bg-deep/75 px-3 py-2.5 text-xs font-medium text-lavenderMuted flex items-center gap-2 transition-all">
+                  <span class="check-dot w-3 h-3 rounded-full border border-lavenderMuted/50 shrink-0"></span>
+                  <span>Playlist Rotation</span>
+                </div>
+              </label>
+
+              <label class="cursor-pointer">
+                <input type="checkbox" name="needs" value="Release Timeline & Prep" class="sr-only ops-checkbox" />
+                <div class="ops-pill rounded-xl border border-violetGlow/30 bg-deep/75 px-3 py-2.5 text-xs font-medium text-lavenderMuted flex items-center gap-2 transition-all">
+                  <span class="check-dot w-3 h-3 rounded-full border border-lavenderMuted/50 shrink-0"></span>
+                  <span>Release Timeline &amp; Prep</span>
+                </div>
+              </label>
+
+              <label class="cursor-pointer">
+                <input type="checkbox" name="needs" value="Curator / General" class="sr-only ops-checkbox" />
+                <div class="ops-pill rounded-xl border border-violetGlow/30 bg-deep/75 px-3 py-2.5 text-xs font-medium text-lavenderMuted flex items-center gap-2 transition-all">
+                  <span class="check-dot w-3 h-3 rounded-full border border-lavenderMuted/50 shrink-0"></span>
+                  <span>Curator / General</span>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <div>
+            <label for="inline-note" class="block font-mono text-xs text-lavenderMuted mb-1.5">
+              Short Note / Target Release Window
+            </label>
+            <textarea
+              id="inline-note"
+              name="note"
+              rows="3"
+              placeholder="Song, release window, or whatever’s currently orbiting your drafts..."
+              class="w-full rounded-xl bg-deep/90 border border-violetGlow/30 focus:border-cyanBright focus:outline-none px-3.5 py-2.5 text-sm text-lilacText placeholder-lavenderMuted/45 transition-colors resize-none"
+            ></textarea>
+          </div>
+
+          <div class="pt-1 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
+            <button
+              type="submit"
+              class="px-6 py-3 rounded-xl font-display font-semibold text-sm bg-gradient-to-r from-supernova to-cyanBright text-void hover:opacity-95 transition-all shadow-cyan-btn cursor-pointer"
+            >
+              Open Email Draft →
+            </button>
+
+            <div class="flex items-center justify-between sm:justify-end gap-2 bg-deep/90 border border-violetGlow/25 rounded-xl px-3 py-2">
+              <a href="mailto:inquiries.outerorbit.co@gmail.com" class="font-mono text-xs text-lavenderMuted hover:text-cyanBright truncate transition-colors">
+                inquiries.outerorbit.co@gmail.com
+              </a>
+              <button
+                type="button"
+                onclick="copyText(this, 'inquiries.outerorbit.co@gmail.com', 'Copied inquiries.outerorbit.co@gmail.com')"
+                class="font-mono text-[11px] px-2.5 py-1 rounded-lg bg-card hover:bg-cardHover text-cyanBright border border-cyanBright/30 transition-colors shrink-0"
+              >
+                Copy
+              </button>
+            </div>
+          </div>
+        </form>
+
+        <div id="inline-confirmation" class="hidden rounded-2xl bg-deep/95 border border-cyanBright/45 p-6 text-center space-y-3">
+          <div class="w-12 h-12 rounded-full bg-cyanBright/15 border border-cyanBright/40 text-cyanBright mx-auto flex items-center justify-center">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+          </div>
+          <h3 class="font-display text-xl font-bold text-lilacText">
+            Email Draft Ready.
+          </h3>
+          <p class="text-sm text-lavenderMuted max-w-md mx-auto">
+            We’ll listen after midnight and follow up with concrete next steps—zero generic copy-paste replies. If your mail app didn’t open, retry or copy the draft below.
+          </p>
+          <pre id="inline-draft-preview" class="text-left font-mono text-[11px] text-lilacText/90 bg-void/80 border border-violetGlow/25 rounded-xl p-3.5 whitespace-pre-wrap break-words max-h-48 overflow-y-auto"></pre>
+          <div class="pt-2 flex flex-wrap items-center justify-center gap-3">
+            <a id="inline-mailto-retry" href="mailto:inquiries.outerorbit.co@gmail.com" class="font-mono text-xs text-cyanBright hover:underline">
+              Open mail app again
+            </a>
+            <span class="text-lavenderMuted/40">•</span>
+            <button type="button" onclick="copyDraft()" class="font-mono text-xs text-cyanBright hover:underline">
+              Copy draft text
+            </button>
+            <span class="text-lavenderMuted/40">•</span>
+            <button type="button" onclick="resetForm()" class="font-mono text-xs text-lavenderMuted hover:text-lilacText">
+              Start another note
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-violetGlow/15 py-8 text-center space-y-4">
+    <div class="flex items-center justify-center gap-3">
+      <a href="https://www.instagram.com/outer.orbit.collective?lqvp=ZXFzeGZqb3A0bmMz" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-10 h-10 rounded-full bg-card border border-violetGlow/25 hover:border-cyanBright text-lavenderMuted hover:text-cyanBright flex items-center justify-center transition-all hover:-translate-y-0.5">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+          <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+        </svg>
+      </a>
+
+      <a href="https://www.tiktok.com/@outer.orbit.co?_r=1&_t=ZP-9CM47vpKe9W" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="w-10 h-10 rounded-full bg-card border border-violetGlow/25 hover:border-cyanBright text-lavenderMuted hover:text-cyanBright flex items-center justify-center transition-all hover:-translate-y-0.5">
+        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
+        </svg>
+      </a>
+
+      <a href="https://open.spotify.com/playlist/2l1W7gc1sPFWTpuJylB6X4?si=zwYfiaAbS56EgjpxwhPPXA&utm_source=native-share-menu&pi=4o0gTob-RM-oL&sci=spotify%3Acard-config%3A38Fxp0nCIRysJXwQFzoIXm" target="_blank" rel="noopener noreferrer" aria-label="Spotify" class="w-10 h-10 rounded-full bg-card border border-violetGlow/25 hover:border-cyanBright text-lavenderMuted hover:text-cyanBright flex items-center justify-center transition-all hover:-translate-y-0.5">
+        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z" />
+        </svg>
+      </a>
+
+      <a href="mailto:inquiries.outerorbit.co@gmail.com" aria-label="Email Outer Orbit Collective" class="w-10 h-10 rounded-full bg-card border border-violetGlow/25 hover:border-cyanBright text-lavenderMuted hover:text-cyanBright flex items-center justify-center transition-all hover:-translate-y-0.5">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+        </svg>
+      </a>
+    </div>
+
+    <div class="space-y-1">
+      <p class="font-display text-sm font-medium text-lilacText">
+        © 2026 Outer Orbit Collective. All rights reserved.
+      </p>
+      <p class="font-mono text-xs text-lavenderMuted/80">
+        Built for after-hours listening • Still cheaper than therapy.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification Banner -->
+  <div id="toast-banner" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-3 transition-all duration-300">
+    <div class="px-4 py-2.5 rounded-full bg-card border border-cyanBright/60 shadow-orbit-glow flex items-center gap-2">
+      <span class="w-2 h-2 rounded-full bg-cyanBright"></span>
+      <span id="toast-text" class="font-mono text-xs text-lilacText">Copied to clipboard</span>
+    </div>
+  </div>
+
+  <script>
+    const INQUIRY_EMAIL = 'inquiries.outerorbit.co@gmail.com';
+    const VALID_PAGES = ['home', 'about', 'process', 'submissions'];
+    let lastDraft = '';
+
+    function showPage(pageId, event) {
+      if (event) event.preventDefault();
+      const nextPage = VALID_PAGES.includes(pageId) ? pageId : 'home';
+
+      document.querySelectorAll('.page-panel').forEach((panel) => {
+        panel.classList.toggle('active', panel.id === `page-${nextPage}`);
+      });
+      document.querySelectorAll('.nav-tab').forEach((tab) => {
+        tab.classList.toggle('active', tab.dataset.page === nextPage);
+      });
+
+      try {
+        history.replaceState(null, '', `#${nextPage}`);
+      } catch (_) {
+        window.location.hash = nextPage;
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function syncPageFromHash() {
+      const hash = window.location.hash.replace('#', '');
+      if (VALID_PAGES.includes(hash)) {
+        showPage(hash);
+      }
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('[data-page]').forEach((el) => {
+        el.addEventListener('click', (e) => showPage(el.dataset.page, e));
+      });
+      syncPageFromHash();
+    });
+    window.addEventListener('hashchange', syncPageFromHash);
+
+    function handleFormSubmit(event) {
+      event.preventDefault();
+      const form = event.target;
+      const formData = new FormData(form);
+      const artist = (formData.get('artist') || 'Artist').toString().trim();
+      const genre = (formData.get('genre') || 'Music').toString().trim();
+      const link = (formData.get('link') || '').toString().trim();
+      const needs = formData.getAll('needs').join(', ');
+      const note = (formData.get('note') || '').toString().trim();
+
+      const subject = `[Outer Orbit] ${genre} — ${artist}`;
+      const body = [
+        `Artist / Project: ${artist}`,
+        `Genre / Vibe: ${genre}`,
+        link ? `Link: ${link}` : null,
+        needs ? `Topic: ${needs}` : null,
+        note ? `\nNote:\n${note}` : null
+      ].filter(Boolean).join('\n');
+
+      lastDraft = `To: ${INQUIRY_EMAIL}\nSubject: ${subject}\n\n${body}`;
+
+      const mailtoUrl = `mailto:${INQUIRY_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      const retryLink = document.getElementById('inline-mailto-retry');
+      if (retryLink) retryLink.href = mailtoUrl;
+
+      window.location.href = mailtoUrl;
+
+      form.classList.add('hidden');
+      const preview = document.getElementById('inline-draft-preview');
+      if (preview) preview.textContent = lastDraft;
+      document.getElementById('inline-confirmation').classList.remove('hidden');
+
+      showToast(`Opening email draft to ${INQUIRY_EMAIL}`);
+    }
+
+    function copyDraft() {
+      copyText(null, lastDraft || INQUIRY_EMAIL, 'Copied email draft');
+    }
+
+    function resetForm() {
+      const form = document.getElementById('inline-inquiry-form');
+      form.reset();
+      form.classList.remove('hidden');
+      document.getElementById('inline-confirmation').classList.add('hidden');
+    }
+
+    function copyText(buttonEl, value, toastMsg) {
+      const finishToast = (msg) => {
+        showToast(msg);
+        if (buttonEl && buttonEl.textContent.trim() === 'Copy') {
+          const original = buttonEl.textContent;
+          buttonEl.textContent = 'Copied!';
+          setTimeout(() => { buttonEl.textContent = original; }, 1800);
+        }
+      };
+
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(value)
+          .then(() => finishToast(toastMsg))
+          .catch(() => fallbackCopy(value, toastMsg, finishToast));
+      } else {
+        fallbackCopy(value, toastMsg, finishToast);
+      }
+    }
+
+    function fallbackCopy(value, toastMsg, finishToast) {
+      const tempArea = document.createElement('textarea');
+      tempArea.value = value;
+      tempArea.setAttribute('readonly', '');
+      tempArea.style.position = 'fixed';
+      tempArea.style.opacity = '0';
+      document.body.appendChild(tempArea);
+      tempArea.select();
+
+      try {
+        document.execCommand('copy');
+        finishToast(toastMsg);
+      } catch (err) {
+        finishToast(`Email: ${INQUIRY_EMAIL}`);
+      } finally {
+        document.body.removeChild(tempArea);
+      }
+    }
+
+    let toastTimeout = null;
+    function showToast(message) {
+      const banner = document.getElementById('toast-banner');
+      const text = document.getElementById('toast-text');
+      text.textContent = message;
+      banner.classList.remove('opacity-0', 'translate-y-3');
+      banner.classList.add('opacity-100', 'translate-y-0');
+
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        banner.classList.add('opacity-0', 'translate-y-3');
+        banner.classList.remove('opacity-100', 'translate-y-0');
+      }, 2600);
+    }
+  </script>
+</body>
+</html>
