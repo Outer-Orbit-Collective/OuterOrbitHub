@@ -148,7 +148,7 @@
         <a href="#services-section" class="text-xs font-medium text-lavenderMuted hover:text-cyanBright px-2.5 py-1.5 rounded-lg transition-colors">
           Flight Ops
         </a>
-        <button onclick="openInquiryModal('artist')" class="text-xs font-semibold bg-card hover:bg-cardHover text-cyanBright border border-cyanBright/40 hover:border-cyanBright px-3.5 py-1.5 rounded-full transition-all shadow-sm">
+        <button type="button" onclick="openInquiryModal('artist')" class="text-xs font-semibold bg-card hover:bg-cardHover text-cyanBright border border-cyanBright/40 hover:border-cyanBright px-3.5 py-1.5 rounded-full transition-all shadow-sm">
           Send to Orbit
         </button>
       </nav>
@@ -255,7 +255,7 @@
               </span>
             </div>
             <p class="text-xs sm:text-sm text-lavenderMuted mt-0.5">
-              Timelines, upload checklists, &amp; outreach before the 11:58 PM panic.
+              Timelines, upload checklists, &amp; outreach notes before the 11:58 PM panic.
             </p>
           </div>
         </div>
@@ -313,7 +313,7 @@
               Flight Ops
             </span>
             <p class="text-xs sm:text-sm text-lavenderMuted mt-0.5">
-              Zero industry theater—how we actually keep releases in orbit.
+              Zero industry theater—how releases stay organized in orbit.
             </p>
           </div>
         </div>
@@ -340,7 +340,7 @@
               Send to Orbit — Demos &amp; Curators
             </span>
             <p class="text-xs sm:text-sm text-lavenderMuted mt-0.5">
-              Drop an unreleased demo or swap rooms with independent curators.
+              Share a listening link or swap rooms with independent curators.
             </p>
           </div>
         </div>
@@ -396,7 +396,7 @@
       <div class="mt-4 pt-4 border-t border-violetGlow/15 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-lavenderMuted">
         <span class="font-mono text-[11px]">Synced straight from Spotify. Built for people whose best ideas happen after the algorithm clocks out.</span>
         <button type="button" onclick="openInquiryModal('curator')" class="text-cyanBright hover:underline font-medium inline-flex items-center gap-1">
-          Pitch a track for next Friday's update
+          Share a track for the next update
           <span>→</span>
         </button>
       </div>
@@ -414,7 +414,7 @@
           </h2>
         </div>
         <p class="font-mono text-xs text-lavenderMuted">
-          You write the bridge. We keep it out of 11:58 PM panic.
+          You write the bridge. I keep it out of 11:58 PM panic.
         </p>
       </div>
 
@@ -492,7 +492,7 @@
             Transmit a Note
           </h2>
           <p class="text-xs sm:text-sm text-lavenderMuted mt-1">
-            No deck required. Drop a link before the coffee gets cold.
+            No deck required. Drop a link before the coffee gets cold—submitting opens a pre-filled email draft to the inbox.
           </p>
         </div>
 
@@ -552,10 +552,10 @@
             </span>
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
               <label class="cursor-pointer">
-                <input type="checkbox" name="needs" value="Full Release Rollout" class="sr-only ops-checkbox" checked />
+                <input type="checkbox" name="needs" value="Release Timeline & Prep" class="sr-only ops-checkbox" checked />
                 <div class="ops-pill rounded-xl border border-violetGlow/30 bg-deep/75 px-3 py-2.5 text-xs font-medium text-lavenderMuted flex items-center gap-2 transition-all">
                   <span class="check-dot w-3 h-3 rounded-full border border-lavenderMuted/50 shrink-0"></span>
-                  <span>Full Release Rollout</span>
+                  <span>Release Timeline &amp; Prep</span>
                 </div>
               </label>
 
@@ -568,10 +568,10 @@
               </label>
 
               <label class="cursor-pointer">
-                <input type="checkbox" name="needs" value="Admin & Distribution" class="sr-only ops-checkbox" />
+                <input type="checkbox" name="needs" value="Tracking & Notes" class="sr-only ops-checkbox" />
                 <div class="ops-pill rounded-xl border border-violetGlow/30 bg-deep/75 px-3 py-2.5 text-xs font-medium text-lavenderMuted flex items-center gap-2 transition-all">
                   <span class="check-dot w-3 h-3 rounded-full border border-lavenderMuted/50 shrink-0"></span>
-                  <span>Admin &amp; Distribution</span>
+                  <span>Tracking &amp; Notes</span>
                 </div>
               </label>
             </div>
@@ -595,7 +595,7 @@
               type="submit"
               class="px-6 py-3 rounded-xl font-display font-semibold text-sm bg-gradient-to-r from-supernova to-cyanBright text-void hover:opacity-95 transition-all shadow-cyan-btn cursor-pointer"
             >
-              Send to Orbit →
+              Open Email Draft →
             </button>
 
             <div class="flex items-center justify-between sm:justify-end gap-2 bg-deep/90 border border-violetGlow/25 rounded-xl px-3 py-2">
@@ -604,7 +604,7 @@
               </a>
               <button
                 type="button"
-                onclick="copyEmail(this)"
+                onclick="copyText(this, 'inquiries.outerorbit.co@gmail.com', 'Copied inquiries.outerorbit.co@gmail.com')"
                 class="font-mono text-[11px] px-2.5 py-1 rounded-lg bg-card hover:bg-cardHover text-cyanBright border border-cyanBright/30 transition-colors shrink-0"
               >
                 Copy
@@ -620,18 +620,19 @@
             </svg>
           </div>
           <h3 class="font-display text-xl font-bold text-lilacText">
-            Signal Received. Logged to the Spreadsheet.
+            Email Draft Ready.
           </h3>
           <p id="inline-confirmation-detail" class="text-sm text-lavenderMuted max-w-md mx-auto">
-            We’ll listen after midnight and follow up with concrete next steps—zero generic copy-paste replies.
+            We’ll listen after midnight and follow up with concrete next steps—zero generic copy-paste replies. If your mail app didn’t open, copy the draft below.
           </p>
+          <pre id="inline-draft-preview" class="text-left font-mono text-[11px] text-lilacText/90 bg-void/80 border border-violetGlow/25 rounded-xl p-3.5 whitespace-pre-wrap break-words max-h-48 overflow-y-auto"></pre>
           <div class="pt-2 flex flex-wrap items-center justify-center gap-3">
-            <button type="button" onclick="resetForm('inline')" class="font-mono text-xs text-cyanBright hover:underline">
-              Send another submission
+            <button type="button" onclick="copyDraft('inline')" class="font-mono text-xs text-cyanBright hover:underline">
+              Copy draft text
             </button>
             <span class="text-lavenderMuted/40">•</span>
-            <button type="button" onclick="copyEmail(this)" class="font-mono text-xs text-lavenderMuted hover:text-lilacText">
-              Copy inquiries.outerorbit.co@gmail.com
+            <button type="button" onclick="resetForm('inline')" class="font-mono text-xs text-lavenderMuted hover:text-lilacText">
+              Start another note
             </button>
           </div>
         </div>
@@ -641,7 +642,7 @@
     <!-- 5. FOOTER -->
     <footer class="pt-4 pb-8 border-t border-violetGlow/15 text-center space-y-5">
       <div class="flex items-center justify-center gap-3">
-        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-10 h-10 rounded-full bg-card border border-violetGlow/25 hover:border-cyanBright text-lavenderMuted hover:text-cyanBright flex items-center justify-center transition-all hover:-translate-y-0.5">
+        <a href="https://www.instagram.com/outer.orbit.collective?lqvp=ZXFzeGZqb3A0bmMz" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-10 h-10 rounded-full bg-card border border-violetGlow/25 hover:border-cyanBright text-lavenderMuted hover:text-cyanBright flex items-center justify-center transition-all hover:-translate-y-0.5">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
             <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
             <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
@@ -649,7 +650,7 @@
           </svg>
         </a>
 
-        <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="w-10 h-10 rounded-full bg-card border border-violetGlow/25 hover:border-cyanBright text-lavenderMuted hover:text-cyanBright flex items-center justify-center transition-all hover:-translate-y-0.5">
+        <a href="https://www.tiktok.com/@outer.orbit.co?_r=1&_t=ZP-9CM47vpKe9W" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="w-10 h-10 rounded-full bg-card border border-violetGlow/25 hover:border-cyanBright text-lavenderMuted hover:text-cyanBright flex items-center justify-center transition-all hover:-translate-y-0.5">
           <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
             <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
           </svg>
@@ -766,11 +767,11 @@
             type="submit"
             class="px-5 py-2.5 rounded-xl font-display font-semibold text-sm bg-gradient-to-r from-supernova to-cyanBright text-void hover:opacity-95 transition-all shadow-cyan-btn"
           >
-            Send to Orbit →
+            Open Email Draft →
           </button>
           <button
             type="button"
-            onclick="copyEmail(this)"
+            onclick="copyText(this, 'inquiries.outerorbit.co@gmail.com', 'Copied inquiries.outerorbit.co@gmail.com')"
             class="font-mono text-xs text-lavenderMuted hover:text-cyanBright py-2 px-3 rounded-xl bg-deep border border-violetGlow/25 text-center"
           >
             Copy inquiries.outerorbit.co@gmail.com
@@ -779,14 +780,20 @@
       </form>
 
       <div id="modal-confirmation" class="hidden rounded-2xl bg-deep border border-cyanBright/45 p-5 text-center space-y-3">
-        <p class="font-mono text-xs text-cyanBright uppercase tracking-wider">LOGGED // STATUS: QUEUED</p>
-        <h4 class="font-display text-lg font-bold text-lilacText">Got it. We’ll review after dark.</h4>
+        <p class="font-mono text-xs text-cyanBright uppercase tracking-wider">DRAFT // MAILTO_HANDOFF</p>
+        <h4 class="font-display text-lg font-bold text-lilacText">Email draft opened.</h4>
         <p id="modal-confirmation-detail" class="text-xs sm:text-sm text-lavenderMuted">
-          Your link has been added to our review queue.
+          We’ll listen after midnight and follow up with concrete next steps—zero generic copy-paste replies.
         </p>
-        <button type="button" onclick="closeInquiryModal()" class="mt-2 px-4 py-2 rounded-xl bg-card border border-cyanBright/40 text-xs font-mono text-cyanBright">
-          Back to Hub
-        </button>
+        <pre id="modal-draft-preview" class="text-left font-mono text-[11px] text-lilacText/90 bg-void/80 border border-violetGlow/25 rounded-xl p-3 whitespace-pre-wrap break-words max-h-40 overflow-y-auto"></pre>
+        <div class="flex flex-wrap items-center justify-center gap-2 pt-1">
+          <button type="button" onclick="copyDraft('modal')" class="px-3.5 py-2 rounded-xl bg-deep border border-violetGlow/30 text-xs font-mono text-cyanBright">
+            Copy Draft
+          </button>
+          <button type="button" onclick="closeInquiryModal()" class="px-4 py-2 rounded-xl bg-card border border-cyanBright/40 text-xs font-mono text-lilacText">
+            Back to Hub
+          </button>
+        </div>
       </div>
     </div>
   </div>
@@ -800,6 +807,9 @@
   </div>
 
   <script>
+    const INQUIRY_EMAIL = 'inquiries.outerorbit.co@gmail.com';
+    const draftStore = { inline: '', modal: '' };
+
     function expandPlaylistSection() {
       const section = document.getElementById('playlist-section');
       section.classList.add('ring-2', 'ring-cyanBright/50');
@@ -847,24 +857,39 @@
       event.preventDefault();
       const form = event.target;
       const formData = new FormData(form);
-      const artist = formData.get('artist') || 'Artist';
-      const genre = formData.get('genre') || 'Music';
+      const artist = (formData.get('artist') || 'Artist').toString().trim();
+      const genre = (formData.get('genre') || 'Music').toString().trim();
+      const link = (formData.get('link') || '').toString().trim();
+      const needs = formData.getAll('needs').join(', ');
+      const note = (formData.get('note') || '').toString().trim();
 
-      if (source === 'inline') {
-        form.classList.add('hidden');
-        const conf = document.getElementById('inline-confirmation');
-        const detail = document.getElementById('inline-confirmation-detail');
-        detail.textContent = `Logged ${artist} (${genre}) into our intake tracker. We’ll listen after midnight and reply directly.`;
-        conf.classList.remove('hidden');
-      } else {
-        form.classList.add('hidden');
-        const conf = document.getElementById('modal-confirmation');
-        const detail = document.getElementById('modal-confirmation-detail');
-        detail.textContent = `${artist} (${genre}) has been queued in our review spreadsheet.`;
-        conf.classList.remove('hidden');
-      }
+      const subject = `[Outer Orbit] ${genre} — ${artist}`;
+      const body = [
+        `Artist / Project: ${artist}`,
+        `Genre / Vibe: ${genre}`,
+        link ? `Link: ${link}` : null,
+        needs ? `Needs: ${needs}` : null,
+        note ? `\nNote:\n${note}` : null
+      ].filter(Boolean).join('\n');
 
-      showToast('Inquiry logged to Outer Orbit');
+      const fullDraft = `To: ${INQUIRY_EMAIL}\nSubject: ${subject}\n\n${body}`;
+      draftStore[source] = fullDraft;
+
+      const mailtoUrl = `mailto:${INQUIRY_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = mailtoUrl;
+
+      form.classList.add('hidden');
+      const conf = document.getElementById(`${source}-confirmation`);
+      const preview = document.getElementById(`${source}-draft-preview`);
+      if (preview) preview.textContent = fullDraft;
+      conf.classList.remove('hidden');
+
+      showToast(`Opening email draft to ${INQUIRY_EMAIL}`);
+    }
+
+    function copyDraft(source) {
+      const text = draftStore[source] || INQUIRY_EMAIL;
+      copyText(null, text, 'Copied email draft');
     }
 
     function resetForm(source) {
@@ -876,26 +901,41 @@
       }
     }
 
-    function copyEmail(buttonEl) {
-      const email = 'inquiries.outerorbit.co@gmail.com';
-      const tempInput = document.createElement('input');
-      tempInput.value = email;
-      document.body.appendChild(tempInput);
-      tempInput.select();
-      tempInput.setSelectionRange(0, 99999);
-
-      try {
-        document.execCommand('copy');
-        showToast('Copied inquiries.outerorbit.co@gmail.com');
+    function copyText(buttonEl, value, toastMsg) {
+      const finishToast = (msg) => {
+        showToast(msg);
         if (buttonEl && buttonEl.textContent.trim() === 'Copy') {
           const original = buttonEl.textContent;
           buttonEl.textContent = 'Copied!';
           setTimeout(() => { buttonEl.textContent = original; }, 1800);
         }
+      };
+
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(value)
+          .then(() => finishToast(toastMsg))
+          .catch(() => fallbackCopy(value, toastMsg, finishToast));
+      } else {
+        fallbackCopy(value, toastMsg, finishToast);
+      }
+    }
+
+    function fallbackCopy(value, toastMsg, finishToast) {
+      const tempArea = document.createElement('textarea');
+      tempArea.value = value;
+      tempArea.setAttribute('readonly', '');
+      tempArea.style.position = 'fixed';
+      tempArea.style.opacity = '0';
+      document.body.appendChild(tempArea);
+      tempArea.select();
+
+      try {
+        document.execCommand('copy');
+        finishToast(toastMsg);
       } catch (err) {
-        showToast('Email: inquiries.outerorbit.co@gmail.com');
+        finishToast(`Email: ${INQUIRY_EMAIL}`);
       } finally {
-        document.body.removeChild(tempInput);
+        document.body.removeChild(tempArea);
       }
     }
 
