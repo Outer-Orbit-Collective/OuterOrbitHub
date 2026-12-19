@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Outer Orbit Collective — Late-Night Discovery &amp; Artist Logistics</title>
-  <meta name="description" content="Late-night discovery & artist logistics. Small collective. Big spreadsheets. Good songs." />
+  <title>Outer Orbit Collective — After-Hours Radar &amp; Release Logistics</title>
+  <meta name="description" content="After-hours radar &amp; release logistics. Small collective. Big spreadsheets. Good songs." />
 
   <!-- Google Fonts: Space Grotesk (Display), Inter (Body), JetBrains Mono (Ops / Spreadsheet precision) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -46,7 +46,6 @@
   </script>
 
   <style>
-    /* Custom Cosmic Void & Starfield Atmosphere */
     body {
       background-color: #0A0814;
       color: #F3F0FF;
@@ -54,7 +53,6 @@
       overflow-x: hidden;
     }
 
-    /* Subtle Starfield Background Layer */
     .starfield-bg {
       background-image:
         radial-gradient(1.5px 1.5px at 14% 18%, rgba(243, 240, 255, 0.55) 50%, transparent 100%),
@@ -69,7 +67,6 @@
         linear-gradient(180deg, #0A0814 0%, #0F0C24 55%, #0A0814 100%);
     }
 
-    /* Subtle Orbital Ring Rotations */
     @keyframes spinSlow {
       from { transform: rotate(0deg); }
       to { transform: rotate(360deg); }
@@ -100,22 +97,11 @@
       animation: pulseStar 5.2s ease-in-out infinite 1.2s;
     }
 
-    /* Custom Scrollbar */
-    ::-webkit-scrollbar {
-      width: 8px;
-    }
-    ::-webkit-scrollbar-track {
-      background: #0A0814;
-    }
-    ::-webkit-scrollbar-thumb {
-      background: #272052;
-      border-radius: 9999px;
-    }
-    ::-webkit-scrollbar-thumb:hover {
-      background: #8B5CF6;
-    }
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #0A0814; }
+    ::-webkit-scrollbar-thumb { background: #272052; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #8B5CF6; }
 
-    /* Glass & Card Borders */
     .cosmos-card {
       background: rgba(23, 19, 51, 0.86);
       backdrop-filter: blur(12px);
@@ -128,7 +114,6 @@
       box-shadow: 0 12px 32px -10px rgba(10, 8, 20, 0.95), 0 0 22px -6px rgba(34, 211, 238, 0.25);
     }
 
-    /* Custom Checkbox Styling */
     .ops-checkbox:checked + .ops-pill {
       background: rgba(34, 211, 238, 0.14);
       border-color: #22D3EE;
@@ -152,7 +137,7 @@
           OUTER ORBIT
         </span>
         <span class="hidden sm:inline-block font-mono text-[11px] text-lavenderMuted/80 border border-violetGlow/25 rounded-full px-2 py-0.5">
-          v1.0 // OPS_HUB
+          v1.0 // FLIGHT_OPS
         </span>
       </a>
 
@@ -161,10 +146,10 @@
           Spins
         </a>
         <a href="#services-section" class="text-xs font-medium text-lavenderMuted hover:text-cyanBright px-2.5 py-1.5 rounded-lg transition-colors">
-          Ops
+          Flight Ops
         </a>
         <button onclick="openInquiryModal('artist')" class="text-xs font-semibold bg-card hover:bg-cardHover text-cyanBright border border-cyanBright/40 hover:border-cyanBright px-3.5 py-1.5 rounded-full transition-all shadow-sm">
-          Work With Us
+          Send to Orbit
         </button>
       </nav>
     </div>
@@ -174,7 +159,6 @@
 
     <!-- 1. HERO / PROFILE HEADER -->
     <section class="text-center flex flex-col items-center">
-      <!-- Status Pill -->
       <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-card/90 border border-violetGlow/30 mb-6 shadow-card-glow">
         <span class="relative flex h-2 w-2">
           <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyanBright opacity-75"></span>
@@ -233,7 +217,6 @@
         </svg>
       </div>
 
-      <!-- Brand Title & Handle -->
       <h1 class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-lilacText">
         Outer Orbit Collective
       </h1>
@@ -241,16 +224,15 @@
         @outerorbit.collective
       </p>
 
-      <!-- Chosen Bio Lines -->
       <p class="mt-4 max-w-md text-sm sm:text-base leading-relaxed text-lavenderMuted">
-        Late-night discovery &amp; artist logistics
+        After-hours radar &amp; release logistics
         <span class="block text-lilacText font-medium mt-1">
           Small collective. Big spreadsheets. Good songs.
         </span>
       </p>
     </section>
 
-    <!-- 2. QUICK-ACTION HUB LINKS (Link-in-Bio Cards) -->
+    <!-- 2. QUICK-ACTION HUB LINKS -->
     <section aria-label="Quick Links" class="space-y-3.5">
       <button
         type="button"
@@ -266,14 +248,14 @@
           <div>
             <div class="flex items-center gap-2">
               <span class="font-display font-semibold text-base sm:text-lg text-lilacText">
-                Work With Us / Artist Inquiry
+                Transmit a Note ↓
               </span>
               <span class="font-mono text-[10px] uppercase tracking-wider px-2 py-0.5 rounded-full bg-cyanBright/20 text-cyanBright border border-cyanBright/30">
-                Roster
+                All Genres Welcome
               </span>
             </div>
             <p class="text-xs sm:text-sm text-lavenderMuted mt-0.5">
-              Hand off your release rollout, distribution prep, &amp; playlist pitching.
+              Timelines, upload checklists, &amp; outreach before the 11:58 PM panic.
             </p>
           </div>
         </div>
@@ -305,7 +287,7 @@
               </span>
             </div>
             <p class="text-xs sm:text-sm text-lavenderMuted mt-0.5">
-              Synced straight from Spotify—update the playlist there, no re-coding needed.
+              Synced straight from Spotify. Built for people whose best ideas happen after the algorithm clocks out.
             </p>
           </div>
         </div>
@@ -328,10 +310,10 @@
           </div>
           <div>
             <span class="font-display font-semibold text-base text-lilacText block">
-              Release Ops &amp; Services
+              Flight Ops
             </span>
             <p class="text-xs sm:text-sm text-lavenderMuted mt-0.5">
-              Zero industry theatre—how we actually organize and push your music.
+              Zero industry theater—how we actually keep releases in orbit.
             </p>
           </div>
         </div>
@@ -355,10 +337,10 @@
           </div>
           <div>
             <span class="font-display font-semibold text-base text-lilacText block">
-              Playlist Curator &amp; Demo Submissions
+              Send to Orbit — Demos &amp; Curators
             </span>
             <p class="text-xs sm:text-sm text-lavenderMuted mt-0.5">
-              Send an unreleased demo or connect as a playlist curator in any genre.
+              Drop an unreleased demo or swap rooms with independent curators.
             </p>
           </div>
         </div>
@@ -412,7 +394,7 @@
       </div>
 
       <div class="mt-4 pt-4 border-t border-violetGlow/15 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-lavenderMuted">
-        <span class="font-mono text-[11px]">Add, remove, or reorder tracks in Spotify and this hub stays in sync.</span>
+        <span class="font-mono text-[11px]">Synced straight from Spotify. Built for people whose best ideas happen after the algorithm clocks out.</span>
         <button type="button" onclick="openInquiryModal('curator')" class="text-cyanBright hover:underline font-medium inline-flex items-center gap-1">
           Pitch a track for next Friday's update
           <span>→</span>
@@ -420,19 +402,19 @@
       </div>
     </section>
 
-    <!-- 3. WHAT WE DO -->
+    <!-- 3. FLIGHT OPS -->
     <section id="services-section" class="space-y-6">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
         <div>
           <span class="font-mono text-xs uppercase tracking-widest text-supernova">
-            OPERATIONS // ZERO FLUFF
+            FLIGHT OPS // ZERO FOG
           </span>
           <h2 class="font-display text-2xl sm:text-3xl font-bold text-lilacText mt-1">
-            What We Actually Do
+            Flight Ops
           </h2>
         </div>
         <p class="font-mono text-xs text-lavenderMuted">
-          You write the bridge. We run the timeline.
+          You write the bridge. We keep it out of 11:58 PM panic.
         </p>
       </div>
 
@@ -447,7 +429,7 @@
             </h3>
           </div>
           <p class="text-sm text-lavenderMuted leading-relaxed mt-3">
-            Clean master WAV checks, split sheets, copyright registration, metadata formatting, and DistroKid or TuneCore upload pipelines—mapped backwards from release day so nothing gets missed at 11:58 PM.
+            Timelines, splits, and upload checklists—so nobody is panicking at 11:58 PM.
           </p>
           <div class="mt-4 flex flex-wrap gap-2">
             <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-deep text-lilacText/90 border border-violetGlow/20">4-Week Release Timelines</span>
@@ -466,7 +448,7 @@
             </h3>
           </div>
           <p class="text-sm text-lavenderMuted leading-relaxed mt-3">
-            Hand-vetted curator research tailored to your exact sonic lane—no bot farms, no pay-for-play traps. Every pitch, follow-up, and response is logged in a shared, transparent spreadsheet you can check anytime.
+            Pitching songs to rooms that actually listen, logged in sheets you can read.
           </p>
           <div class="mt-4 flex flex-wrap gap-2">
             <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-deep text-lilacText/90 border border-violetGlow/20">Vetted Curators</span>
@@ -485,12 +467,12 @@
             </h3>
           </div>
           <p class="text-sm text-lavenderMuted leading-relaxed mt-3">
-            Short-form song-hook mapping, lyric clip ideas, and cross-genre discovery—built for good songs regardless of lane, from pop and hip-hop to rock, country, electronic, and acoustic.
+            Hooks, pacing, and multi-genre orbit notes without the PR fog—open to pop, hip-hop, rock, country, electronic, and acoustic.
           </p>
           <div class="mt-4 flex flex-wrap gap-2">
             <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-deep text-lilacText/90 border border-violetGlow/20">15s Hook Strategy</span>
             <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-deep text-lilacText/90 border border-violetGlow/20">Rollout Calendars</span>
-            <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-deep text-lilacText/90 border border-violetGlow/20">All Genres Welcome</span>
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-deep text-lilacText/90 border border-violetGlow/20">Multi-Genre Orbit</span>
           </div>
         </article>
       </div>
@@ -507,10 +489,10 @@
             DIRECT DISPATCH
           </span>
           <h2 class="font-display text-2xl font-bold text-lilacText mt-1">
-            Artist &amp; Demo Inquiry
+            Transmit a Note
           </h2>
           <p class="text-xs sm:text-sm text-lavenderMuted mt-1">
-            No formal pitch deck needed. Drop a link and tell us what’s currently on your plate.
+            No deck required. Drop a link before the coffee gets cold.
           </p>
         </div>
 
@@ -603,7 +585,7 @@
               id="inline-note"
               name="note"
               rows="3"
-              placeholder="Tell us about the track, your timeline, or send over your playlist link..."
+              placeholder="Song, release window, or whatever’s currently orbiting your drafts..."
               class="w-full rounded-xl bg-deep/90 border border-violetGlow/30 focus:border-cyanBright focus:outline-none px-3.5 py-2.5 text-sm text-lilacText placeholder-lavenderMuted/45 transition-colors resize-none"
             ></textarea>
           </div>
@@ -613,7 +595,7 @@
               type="submit"
               class="px-6 py-3 rounded-xl font-display font-semibold text-sm bg-gradient-to-r from-supernova to-cyanBright text-void hover:opacity-95 transition-all shadow-cyan-btn cursor-pointer"
             >
-              Transmit Inquiry →
+              Send to Orbit →
             </button>
 
             <div class="flex items-center justify-between sm:justify-end gap-2 bg-deep/90 border border-violetGlow/25 rounded-xl px-3 py-2">
@@ -691,13 +673,13 @@
           © 2026 Outer Orbit Collective. All rights reserved.
         </p>
         <p class="font-mono text-xs text-lavenderMuted/80">
-          Late-night discovery &amp; artist logistics • Small collective. Big spreadsheets. Good songs.
+          Built for after-hours listening • Still cheaper than therapy.
         </p>
       </div>
     </footer>
   </main>
 
-  <!-- INTERACTIVE MODAL DRAWER FOR QUICK-ACTION HUB BUTTONS -->
+  <!-- INTERACTIVE MODAL DRAWER -->
   <div id="inquiry-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-void/80 backdrop-blur-md" role="dialog" aria-modal="true" aria-labelledby="modal-title">
     <div class="cosmos-card w-full max-w-lg rounded-3xl p-5 sm:p-7 relative shadow-orbit-glow border-cyanBright/40 max-h-[90vh] overflow-y-auto">
       <div class="flex items-start justify-between gap-4 mb-5">
@@ -706,7 +688,7 @@
             ARTIST INTAKE
           </span>
           <h3 id="modal-title" class="font-display text-xl sm:text-2xl font-bold text-lilacText mt-0.5">
-            Work With Outer Orbit
+            Send to Orbit
           </h3>
         </div>
         <button type="button" onclick="closeInquiryModal()" class="w-9 h-9 rounded-full bg-deep border border-violetGlow/30 hover:border-cyanBright text-lavenderMuted hover:text-lilacText flex items-center justify-center transition-colors" aria-label="Close modal">
@@ -774,7 +756,7 @@
             id="modal-note"
             name="note"
             rows="3"
-            placeholder="Release date, demo link notes, or playlist submission details..."
+            placeholder="Song, release window, or whatever’s currently orbiting your drafts..."
             class="w-full rounded-xl bg-deep/95 border border-violetGlow/30 focus:border-cyanBright focus:outline-none px-3.5 py-2.5 text-sm text-lilacText placeholder-lavenderMuted/45 resize-none"
           ></textarea>
         </div>
@@ -837,11 +819,11 @@
 
       if (mode === 'curator') {
         badge.textContent = 'CURATOR & DEMO PITCH';
-        title.textContent = 'Playlist & Demo Submissions';
+        title.textContent = 'Send to Orbit';
         genreSelect.value = 'Playlist Curator / Other';
       } else {
         badge.textContent = 'ARTIST INTAKE';
-        title.textContent = 'Work With Outer Orbit';
+        title.textContent = 'Transmit a Note';
         genreSelect.value = 'Pop';
       }
 
