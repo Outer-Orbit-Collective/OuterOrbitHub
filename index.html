@@ -181,7 +181,7 @@
           <span class="relative inline-flex rounded-full h-2 w-2 bg-cyanBright"></span>
         </span>
         <span class="font-mono text-[11px] sm:text-xs tracking-wide text-lavenderMuted">
-          Open for Indie Songwriter &amp; Multi-Genre Release Ops
+          Open to All Genres • Release Ops &amp; Curation
         </span>
       </div>
 
@@ -358,7 +358,7 @@
               Playlist Curator &amp; Demo Submissions
             </span>
             <p class="text-xs sm:text-sm text-lavenderMuted mt-0.5">
-              Send an unreleased demo or connect as an independent playlist curator.
+              Send an unreleased demo or connect as a playlist curator in any genre.
             </p>
           </div>
         </div>
@@ -462,14 +462,14 @@
               02
             </span>
             <h3 class="font-display text-lg sm:text-xl font-bold text-lilacText">
-              Independent Playlist Outreach
+              Targeted Playlist Outreach
             </h3>
           </div>
           <p class="text-sm text-lavenderMuted leading-relaxed mt-3">
             Hand-vetted curator research tailored to your exact sonic lane—no bot farms, no pay-for-play traps. Every pitch, follow-up, and response is logged in a shared, transparent spreadsheet you can check anytime.
           </p>
           <div class="mt-4 flex flex-wrap gap-2">
-            <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-deep text-lilacText/90 border border-violetGlow/20">Vetted Indie Curators</span>
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-deep text-lilacText/90 border border-violetGlow/20">Vetted Curators</span>
             <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-deep text-lilacText/90 border border-violetGlow/20">Live Tracking Sheets</span>
             <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-deep text-lilacText/90 border border-violetGlow/20">Spotify for Artists Pitching</span>
           </div>
@@ -485,12 +485,12 @@
             </h3>
           </div>
           <p class="text-sm text-lavenderMuted leading-relaxed mt-3">
-            Short-form song-hook mapping, lyric clip ideas, and multi-genre discovery—rooted in acoustic singer-songwriters and expanding naturally into bedroom pop, indie rock, and late-night electronic.
+            Short-form song-hook mapping, lyric clip ideas, and cross-genre discovery—built for good songs regardless of lane, from pop and hip-hop to rock, country, electronic, and acoustic.
           </p>
           <div class="mt-4 flex flex-wrap gap-2">
             <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-deep text-lilacText/90 border border-violetGlow/20">15s Hook Strategy</span>
             <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-deep text-lilacText/90 border border-violetGlow/20">Rollout Calendars</span>
-            <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-deep text-lilacText/90 border border-violetGlow/20">Multi-Genre Orbit</span>
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-deep text-lilacText/90 border border-violetGlow/20">All Genres Welcome</span>
           </div>
         </article>
       </div>
@@ -539,10 +539,12 @@
                 name="genre"
                 class="w-full rounded-xl bg-deep/90 border border-violetGlow/30 focus:border-cyanBright focus:outline-none px-3.5 py-2.5 text-sm text-lilacText transition-colors"
               >
-                <option value="Indie Singer-Songwriter">Indie Singer-Songwriter</option>
-                <option value="Bedroom Pop">Bedroom Pop</option>
-                <option value="Indie Rock / Alt">Indie Rock / Alt</option>
-                <option value="Lo-Fi / Electronic">Lo-Fi / Electronic</option>
+                <option value="Pop">Pop</option>
+                <option value="Hip-Hop / R&amp;B">Hip-Hop / R&amp;B</option>
+                <option value="Rock / Alt">Rock / Alt</option>
+                <option value="Electronic / Lo-Fi">Electronic / Lo-Fi</option>
+                <option value="Country / Folk / Acoustic">Country / Folk / Acoustic</option>
+                <option value="Singer-Songwriter">Singer-Songwriter</option>
                 <option value="Playlist Curator / Other">Playlist Curator / Other</option>
               </select>
             </div>
@@ -739,11 +741,13 @@
               name="genre"
               class="w-full rounded-xl bg-deep/95 border border-violetGlow/30 focus:border-cyanBright focus:outline-none px-3.5 py-2.5 text-sm text-lilacText"
             >
-              <option value="Indie Singer-Songwriter">Indie Singer-Songwriter</option>
-              <option value="Bedroom Pop">Bedroom Pop</option>
-              <option value="Indie Rock / Alt">Indie Rock / Alt</option>
-              <option value="Lo-Fi / Electronic">Lo-Fi / Electronic</option>
-              <option value="Independent Playlist Curator">Independent Playlist Curator</option>
+              <option value="Pop">Pop</option>
+              <option value="Hip-Hop / R&amp;B">Hip-Hop / R&amp;B</option>
+              <option value="Rock / Alt">Rock / Alt</option>
+              <option value="Electronic / Lo-Fi">Electronic / Lo-Fi</option>
+              <option value="Country / Folk / Acoustic">Country / Folk / Acoustic</option>
+              <option value="Singer-Songwriter">Singer-Songwriter</option>
+              <option value="Playlist Curator / Other">Playlist Curator / Other</option>
             </select>
           </div>
 
@@ -834,11 +838,11 @@
       if (mode === 'curator') {
         badge.textContent = 'CURATOR & DEMO PITCH';
         title.textContent = 'Playlist & Demo Submissions';
-        genreSelect.value = 'Independent Playlist Curator';
+        genreSelect.value = 'Playlist Curator / Other';
       } else {
         badge.textContent = 'ARTIST INTAKE';
         title.textContent = 'Work With Outer Orbit';
-        genreSelect.value = 'Indie Singer-Songwriter';
+        genreSelect.value = 'Pop';
       }
 
       modal.classList.remove('hidden');
@@ -862,7 +866,7 @@
       const form = event.target;
       const formData = new FormData(form);
       const artist = formData.get('artist') || 'Artist';
-      const genre = formData.get('genre') || 'Indie';
+      const genre = formData.get('genre') || 'Music';
 
       if (source === 'inline') {
         form.classList.add('hidden');
